@@ -33,9 +33,10 @@ changes; keep the 1560×940 size so the layout does not shift.
 2. **The licence line says MIT.** `Cargo.toml` already declares MIT. If the
    project is published under a different licence, change it in the hero note,
    the support band and the footer.
-3. **Donation links.** The support band points at `ko-fi.com/srxyt`; there is no
-   GitHub Sponsors button until that account is enrolled. The footer repeats the
-   Ko-fi link.
+3. **Donation links.** The support band offers `ko-fi.com/srxyt` (one-off) and
+   `github.com/sponsors/SRXYT` (recurring). The Sponsors page returns 200 only
+   once the profile is published in the Sponsors dashboard; until then GitHub
+   redirects it to the profile.
 4. **Claims stay measured.** The numbers come from the README's stress probe
    and from the screenshot's own status bar. If a number changes, change it in
    both the ledger and the hero caption.
