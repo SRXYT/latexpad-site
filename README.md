@@ -1,5 +1,7 @@
 # latexpad-site
 
+Live at <https://srxyt.github.io/latexpad-site/>.
+
 Static landing page for [latexpad](../latexpad). One file, no build step, no
 tracking. Open `index.html` directly or serve the folder:
 
